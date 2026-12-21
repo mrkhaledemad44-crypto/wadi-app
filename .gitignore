@@ -1,0 +1,11 @@
+# مفتاح التوقيع مينفعش يترفع على الريبو
+keystore/
+*.jks
+*.keystore
+password.txt
+# مخرجات البناء
+build/
+*.apk
+*.idsig
+.gradle/
+local.properties
